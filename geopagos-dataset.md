@@ -1,3 +1,10 @@
+Full Stack Developer
+
+Agregar Reactjs (dashboard - merchant panel) Algunas cosas de onboarding?
+
+- Descargar QR por sucursal
+- Crear un dashboard (merchant panel) desde 0
+
 Apuntes:
 
 despliegues eks, tipo canary y directo. gitflow con tags y versionado,. repo_cd y pipelines.
