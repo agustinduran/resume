@@ -1,3 +1,5 @@
+Empresa de adquirencia
+
 Full Stack Developer
 
 Agregar Reactjs (dashboard - merchant panel) Algunas cosas de onboarding?
